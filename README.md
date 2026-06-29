@@ -1,8 +1,8 @@
 # AI-powered Resume Analyzer & Interview Prep Assistant
 
-### Course Code: CSE4104
+### Course Code: CSE4204
 ### Section: 8B
-### Team Name: CSE4104-8B-T03
+### Team Name: CSE4204-8B-T03
 
 ---
 
@@ -12,7 +12,7 @@ This project introduces an intelligent, web-based platform engineered to assist 
 ## Team Information
 * **Team Leader:** Sanjida Akter Urmi (ID: 11220320886)
 * **Team Member:** Aspia Sultana Nafiza (ID: 11220320876)
-
+* **Team Member:**Humaira Afrin Prionti (ID: 11220320955)
 ## Proposed Features
 * **Authentication System:** Secure student credential sign-up and custom profile validation architecture.
 * **Dashboard:** Interactive overview showing submission history, recent compatibility metrics, and skill tracking progress indicators.
