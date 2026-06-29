@@ -2,7 +2,7 @@
 
 ### Course Code: CSE4204
 ### Section: 8B
-### Team Name: CSE4204-8B-T03
+### Team Name: CSE4204-8B-T02
 
 ---
 
